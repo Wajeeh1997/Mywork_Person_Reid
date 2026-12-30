@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+# model weights and TensorBoard event files are never committed
+*.pth
+*.pt
+*.safetensors
+*tfevents*
+# raw datasets and secrets
+datasets/
+data/
+.env
+*.token
+.ipynb_checkpoints/
+# per-run text logs live in results/logs/ and ARE committed (weights inside are blocked by the rules above)

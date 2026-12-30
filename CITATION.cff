@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "Convolutional versus Transformer Backbones for Person Re-Identification: Cross-Dataset Generalization, Adaptation, and Computational Cost"
+authors:
+  - family-names: "Rizvi"
+    given-names: "Syed Wajeeh Abbas"
+type: software
+license: MIT
+repository-code: "https://github.com/Wajeeh1997/Mywork_Person_Reid"

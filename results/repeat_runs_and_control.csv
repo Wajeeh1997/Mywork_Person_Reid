@@ -1,0 +1,19 @@
+model,trained_on,tested_on,type,rank1,rank5,rank10,mAP,note
+deit_market,Market1501,Market1501,same-domain,93.14,97.92,98.60,84.03,ImageNet-1k-only DeiT-B/16 control
+deit_market,Market1501,DukeMTMC,cross-domain,54.40,68.49,73.65,36.50,ImageNet-1k-only DeiT-B/16 control
+vit_market_r2,Market1501,Market1501,same-domain,93.68,98.04,99.17,85.81,second independent run
+vit_market_r2,Market1501,DukeMTMC,cross-domain,62.12,74.42,79.31,44.51,second independent run
+vit_market_r3,Market1501,Market1501,same-domain,93.91,98.19,99.02,85.93,third independent run
+vit_market_r3,Market1501,DukeMTMC,cross-domain,60.95,74.10,79.35,43.82,third independent run
+r50_market_r2,Market1501,Market1501,same-domain,94.45,98.28,98.93,86.33,second independent run
+r50_market_r2,Market1501,DukeMTMC,cross-domain,28.05,43.04,48.65,15.79,second independent run
+r50_market_r2+AdaBN,Market1501,DukeMTMC,cross+AdaBN,39.59,54.76,61.58,24.41,second independent run
+r50ibn_market_r2,Market1501,Market1501,same-domain,95.10,98.31,99.08,88.14,second independent run
+r50ibn_market_r2,Market1501,DukeMTMC,cross-domain,40.31,55.30,62.48,25.65,second independent run
+r50ibn_market_r2+AdaBN,Market1501,DukeMTMC,cross+AdaBN,43.72,58.21,64.68,28.23,second independent run
+r50_market_r3,Market1501,Market1501,same-domain,94.42,98.31,99.02,86.51,third independent run
+r50_market_r3,Market1501,DukeMTMC,cross-domain,29.08,43.00,49.69,16.41,third independent run
+r50_market_r3+AdaBN,Market1501,DukeMTMC,cross+AdaBN,39.41,55.61,62.48,25.13,third independent run
+r50ibn_market_r3,Market1501,Market1501,same-domain,94.95,98.37,99.02,87.90,third independent run
+r50ibn_market_r3,Market1501,DukeMTMC,cross-domain,41.07,56.87,63.42,26.12,third independent run
+r50ibn_market_r3+AdaBN,Market1501,DukeMTMC,cross+AdaBN,43.63,59.38,65.53,28.57,third independent run

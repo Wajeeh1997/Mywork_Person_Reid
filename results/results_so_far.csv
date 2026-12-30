@@ -1,0 +1,17 @@
+model,trained_on,tested_on,type,rank1,rank5,rank10,mAP
+r50_market,Market1501,Market1501,same-domain,94.24,98.28,99.02,86.18
+r50_market,Market1501,DukeMTMC,cross-domain,29.13,43.54,49.82,16.14
+r50_duke,DukeMTMC,Market1501,cross-domain,48.57,65.44,71.94,22.69
+r50_duke,DukeMTMC,DukeMTMC,same-domain,86.22,94.12,96.14,76.35
+vit_market,Market1501,Market1501,same-domain,93.94,98.07,98.93,85.82
+vit_market,Market1501,DukeMTMC,cross-domain,61.27,74.51,79.13,43.69
+vit_duke,DukeMTMC,Market1501,cross-domain,64.34,78.5,83.37,38.19
+vit_duke,DukeMTMC,DukeMTMC,same-domain,88.51,94.7,96.72,78.46
+r50_market+AdaBN,Market1501,DukeMTMC,cross+AdaBN,37.03,54.35,59.61,23.42
+r50_duke+AdaBN,DukeMTMC,Market1501,cross+AdaBN,51.96,69.09,75.86,25.75
+r50ibn_market,Market1501,Market1501,same-domain,95.22,98.57,99.05,87.78
+r50ibn_market,Market1501,DukeMTMC,cross-domain,42.32,58.48,64.59,27.2
+r50ibn_market+AdaBN,Market1501,DukeMTMC,cross+AdaBN,43.54,59.52,65.53,28.85
+r50ibn_duke,DukeMTMC,DukeMTMC,same-domain,89.41,94.97,96.27,79.04
+r50ibn_duke,DukeMTMC,Market1501,cross-domain,53.89,69.57,75.39,26.9
+r50ibn_duke+AdaBN,DukeMTMC,Market1501,cross+AdaBN,55.17,71.05,76.57,28.58

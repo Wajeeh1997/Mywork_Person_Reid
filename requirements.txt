@@ -1,0 +1,14 @@
+# Kaggle images already provide most of these. FastReID v1.3 is cloned by the scripts themselves.
+torch
+torchvision
+timm
+numpy
+pandas
+matplotlib
+opencv-python
+huggingface_hub
+yacs
+termcolor
+tabulate
+faiss-cpu
+scikit-learn
